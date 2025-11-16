@@ -9,6 +9,16 @@ npm run serve
 
 `dev`中的`serve.vue`为调试页面
 
+## 3.打包
+```zsh
+npm run build
+```
+
+## 4.发布
+```zsh
+npm run release
+```
+
 # 使用
 
 ```zsh
